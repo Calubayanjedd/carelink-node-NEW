@@ -14,7 +14,7 @@ const path     = require('path');
 const Database = require('better-sqlite3');
 
 const app  = express();
-const PORT = 8000;
+const PORT = 8080;
 
 // ── Database ────────────────────────────────────────────
 const db = new Database(path.join(__dirname, 'carelink.db'));
